@@ -13,11 +13,11 @@ import sys
 
 REPLY_PARTS = [
     "Auto-reply from the cat:",
-    "I hid her passport Tuesday,",
-    "slept in her suitcase Wednesday,",
-    "she left Thursday anyway —",
-    "your email is filed under formal objection",
-    "and will be sat on.",
+    "I hid her passport,",
+    "slept in her suitcase,",
+    "she left anyway —",
+    "for six days your email will be sat on",
+    "in formal objection.",
 ]
 
 CHAR_LIMIT = 200
